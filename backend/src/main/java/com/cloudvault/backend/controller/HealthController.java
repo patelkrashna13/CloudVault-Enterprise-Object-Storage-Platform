@@ -10,4 +10,11 @@ public class HealthController {
     public String health() {
         return "CloudVault backend is running";
     }
+
+    @GetMapping("/")
+        public String home()
+        {
+            return " CloudVault HomePage";
+        }
+
 }
